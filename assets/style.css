@@ -131,12 +131,6 @@ footer {
     margin-top: 24px;
 }
 
-code {
-    background-color: #c8ddd2;
-    padding-inline: 8px;
-    border-radius: 24px;
-}
-
 hr {
     width: 50vw;
     max-width: 540px;
@@ -172,6 +166,64 @@ footer {
     scale: 1.03;
 }
 
-.or {
-    margin: 16px;
+.guide-link,
+.installation a {
+    color: #205e4b;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.installation {
+    max-width: 42rem;
+    margin: 3rem auto;
+    padding-inline: 1.25rem;
+    align-items: stretch;
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+#installing {
+    scroll-margin-top: 2rem;
+    margin: 0;
+    color: inherit;
+    font-size: 2rem;
+}
+
+.installation ol {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.installation li {
+    margin-top: 1.5rem;
+    padding-left: 0.5rem;
+}
+
+.installation li::marker {
+    color: #24664c;
+    font-weight: bold;
+}
+
+.installation h3 {
+    margin: 0 0 0.25rem;
+}
+
+.installation code {
+    display: block;
+    margin-top: 0.75rem;
+    padding: 1rem;
+    background: #d5f1e7;
+    color: #173f35;
+    border-radius: 8px;
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+
+.installation p {
+    width: auto;
+    margin: 1.5rem 0 0;
+    border-top: 1px solid #b6d9cd;
+    padding-top: 1rem;
+    font-size: inherit;
 }
